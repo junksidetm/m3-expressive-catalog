@@ -41,7 +41,7 @@
   "community_archetypes": {
     "connected_settings": {
       "origin": "DenserMeerkat/June",
-      "benchmark_reference": "junksidetm/PulseStudio",
+      "benchmark_reference": "mrdarksidetm/PulseStudio",
       "container_radius_dp": 28,
       "inner_spacing_dp": 2,
       "item_geometry": {
@@ -53,14 +53,14 @@
     },
     "docked_mini_player": {
       "origin": "cromaguy/Rhythm",
-      "benchmark_reference": "junksidetm/PulseStudio",
+      "benchmark_reference": "mrdarksidetm/PulseStudio",
       "dock_position": "bottom_above_nav",
       "progress_indicator": "LinearProgressIndicator (2dp hairline)",
       "shape": "RoundedCornerShape(16.dp)"
     },
     "oled_dark_mode": {
       "origin": "MorpheApp/morphe-manager",
-      "benchmark_reference": "junksidetm/PulseStudio",
+      "benchmark_reference": "mrdarksidetm/PulseStudio",
       "canvas_color": "#000000",
       "surface_container_low": "#121214",
       "hairline_contrast_border": "1dp outlineVariant (alpha 0.25)"

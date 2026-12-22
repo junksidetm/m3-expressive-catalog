@@ -3,7 +3,7 @@
 <h1>M3 Expressive Catalog 🎨📱</h1>
 <br>
 
-[![Android CI](https://github.com/gojoyadav/m3-expressive-catalog/actions/workflows/ci.yml/badge.svg)](https://github.com/junksidetm/m3-expressive-catalog/actions/workflows/ci.yml)
+[![Android CI](https://github.com/gojoyadav/m3-expressive-catalog/actions/workflows/ci.yml/badge.svg)](https://github.com/mrdarksidetm/m3-expressive-catalog/actions/workflows/ci.yml)
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-2024.10.01-green.svg)](https://developer.android.com/develop/ui/compose)
 [![Material 3 Expressive](https://img.shields.io/badge/Material%203-Expressive-purple.svg)](https://m3.material.io/)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.0.21-blue.svg)](https://kotlinlang.org/)
@@ -90,7 +90,7 @@ If you are an AI assistant, coding agent, or prompt engineer:
 
 ## ⚡ Ecosystem & Companion Benchmarks
 
-- **[Pulse Studio (junksidetm/PulseStudio)](https://github.com/junksidetm/PulseStudio):** An open-source A/B benchmark Android application that stress-tests this catalog's Material 3 Expressive specifications in a live audio-mockup environment, contrasting "The AI Way" against real-world Community FOSS implementation patterns (June connected settings, Morphe appearance suites, OLED pure-black themes, and docked media players). We actively encourage cross-repository collaboration and mutual design synthesis!
+- **[Pulse Studio (mrdarksidetm/PulseStudio)](https://github.com/mrdarksidetm/PulseStudio):** An open-source A/B benchmark Android application that stress-tests this catalog's Material 3 Expressive specifications in a live audio-mockup environment, contrasting "The AI Way" against real-world Community FOSS implementation patterns (June connected settings, Morphe appearance suites, OLED pure-black themes, and docked media players). We actively encourage cross-repository collaboration and mutual design synthesis!
 
 ## 📜 License
 This project is open-source and available under the [Apache 2.0 License](LICENSE).

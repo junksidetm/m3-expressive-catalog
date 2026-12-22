@@ -345,7 +345,7 @@ fun AboutScreen(
                             )
                         },
                         colors = ListItemDefaults.colors(containerColor = Color.Transparent),
-                        modifier = Modifier.clickable { openUrl("https://github.com/junksidetm/m3-expressive-catalog") }
+                        modifier = Modifier.clickable { openUrl("https://github.com/mrdarksidetm/m3-expressive-catalog") }
                     )
 
                     Row(
@@ -356,7 +356,7 @@ fun AboutScreen(
                     ) {
                         // GitHub Pill Button (Points to exact repository)
                         Surface(
-                            onClick = { openUrl("https://github.com/junksidetm/m3-expressive-catalog") },
+                            onClick = { openUrl("https://github.com/mrdarksidetm/m3-expressive-catalog") },
                             shape = RoundedCornerShape(100),
                             color = MaterialTheme.colorScheme.surfaceContainerHighest,
                             modifier = Modifier.weight(1f)
@@ -427,7 +427,7 @@ fun AboutScreen(
                     trailingContent = { Icon(Icons.AutoMirrored.Rounded.ArrowForwardIos, contentDescription = null, modifier = Modifier.size(14.dp)) },
                     index = 0,
                     count = 4,
-                    onClick = { openUrl("https://github.com/junksidetm/m3-expressive-catalog/releases/latest") }
+                    onClick = { openUrl("https://github.com/mrdarksidetm/m3-expressive-catalog/releases/latest") }
                 )
 
                 // Item 1: Open Source Repository (exact repository URL)
@@ -438,7 +438,7 @@ fun AboutScreen(
                     trailingContent = { Icon(Icons.AutoMirrored.Rounded.ArrowForwardIos, contentDescription = null, modifier = Modifier.size(14.dp)) },
                     index = 1,
                     count = 4,
-                    onClick = { openUrl("https://github.com/junksidetm/m3-expressive-catalog") }
+                    onClick = { openUrl("https://github.com/mrdarksidetm/m3-expressive-catalog") }
                 )
 
                 // Item 2: Material 3 Guidelines
@@ -554,7 +554,7 @@ fun AboutScreen(
                             Version 2.0, January 2004
                          http://www.apache.org/licenses/
 
-    Copyright 2026 Abhijeet Yadav / junksidetm
+    Copyright 2026 Abhijeet Yadav / mrdarksidetm
     Copyright 2026 Harsh Yadav / gojoyadav
 
     Licensed under the Apache License, Version 2.0 (the "License");
